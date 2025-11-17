@@ -14,18 +14,6 @@
 
 ## 👨‍💻 About Me
 
-```typescript
-const wassim = {
-    location: "Tunis, Tunisia 🇹🇳",
-    education: "Software Engineering @ ESPRIT (2023 - Present)",
-    previousEducation: "Bachelor's in IT @ ISAMM (2020 - 2023)",
-    currentRole: "DevOps & Full-Stack Developer",
-    specialization: ["DevOps", "CI/CD", "Azure Cloud", "Microservices"],
-    lookingFor: "6-month end-of-study internship",
-    workExperience: "3 internships completed",
-    funFact: "I turn coffee ☕ into code 💻 and pipelines 🚀"
-};
-```
 
 🎓 **Software Engineering Student** at ESPRIT | Previously **IT Bachelor** at ISAMM  
 💼 **3+ Professional Internships** in DevOps, Web & Mobile Development  
@@ -360,22 +348,6 @@ I'm always open to interesting conversations and collaboration opportunities!
 - 💡 Tech Discussions & Knowledge Sharing
 - 🎯 Freelance Work
 
-### 🎯 What I Bring:
-- ✅ **3+ Professional Internships** in DevOps and Full-Stack Development
-- ☁️ Hands-on experience with **Azure Cloud** and **Kubernetes**
-- 🔄 Expertise in **CI/CD pipeline** design and implementation
-- 🏗️ Strong background in **microservices architecture**
-- 🤝 Proven **team collaboration** in Agile/Scrum environments
-- 💪 Motivated, rigorous, and eager to learn new technologies
 
 </div>
 
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&fontSize=0" />
-  
-  **⭐️ From [wassimchamakh](https://github.com/wassimchamakh) | Made with ❤️ and lots of ☕**
-  
-  ![](https://hit.yhype.me/github/profile?user_id=91087142)
-</div>

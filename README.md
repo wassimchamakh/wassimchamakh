@@ -94,32 +94,6 @@ const wassim = {
 
 ---
 
-## 💼 Professional Experience
-
-### ☁️ DevOps Engineer Intern | Sopra HR Software, Tunis
-**CI/CD Pipeline Implementation**
-- 🚀 Implemented complete CI/CD pipeline with **Jenkins**, **Docker**, and **Terraform**
-- ☁️ Deployed on **Azure Kubernetes Service (AKS)** with **Azure Container Registry (ACR)**
-- 🔄 Set up **ArgoCD** and **Helm** for GitOps-based deployments
-- 📊 Integrated **SonarQube** for code quality, **Nexus** for artifact management
-- 📈 Configured **Prometheus** and **Grafana** for monitoring and observability
-- ✅ Implemented automated testing with unit tests
-
-### 📱 Web & Mobile Developer Intern | MONOPRIX, Tunis
-**Agile Team Development (Scrum)**
-- 🛍️ Designed and developed web back-office and mobile price-tracking application
-- 📱 Built cross-platform solutions using **Android**, **Flutter**, and **Angular**
-- ⚡ Implemented backend services with **Java SpringBoot** and **MySQL**
-- 🔧 Managed version control and collaboration with **GitHub**
-
-### 💻 Analyst Developer Intern | International Information Developments (IID), Tunis
-**Quality Assurance & Development**
-- 🐛 Performed qualification, testing, and bug fixing for project tracking application
-- 🔨 Developed new features and enhancements using **C#**, **.NET**, and **XAML**
-- 🗃️ Worked with **SQL** databases and **DevBooster** tools
-- ✅ Followed **QCHP** quality standards
-
----
 
 ## 🎯 Academic Projects
 
@@ -357,81 +331,6 @@ Angular admin dashboard
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=wassimchamakh&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
 </div>
-
----
-
-## 💼 Skills Overview
-
-```javascript
-{
-  "Frontend": [
-    "JavaScript", "TypeScript", "Angular", "ReactJS", "Next.js",
-    "Flutter", "FlutterFlow", "JavaFX", "HTML/CSS", "TailwindCSS"
-  ],
-  "Backend": [
-    "Java", "Spring Boot", "Python", "Django", "Flask",
-    "PHP", "Laravel", "Symfony", "C#", ".NET",
-    "Node.js", "Express", "Dart"
-  ],
-  "DevOps & Cloud": [
-    "Microsoft Azure", "Azure Kubernetes Service (AKS)",
-    "Azure Container Registry (ACR)", "Docker", "Kubernetes",
-    "Jenkins", "GitHub Actions", "Terraform", "ArgoCD", "Helm",
-    "CI/CD Pipelines", "GitOps"
-  ],
-  "Monitoring & Quality": [
-    "SonarQube", "Nexus", "Prometheus", "Grafana",
-    "Unit Testing", "Code Quality Analysis"
-  ],
-  "Databases": ["MySQL", "MongoDB", "PostgreSQL", "SQL Server"],
-  "Mobile": ["Android", "Flutter", "FlutterFlow", "Cross-platform"],
-  "Tools": [
-    "Git/GitHub", "Android Studio", "Linux",
-    "VS Code", "Adobe XD", "Figma", "DevBooster"
-  ],
-  "Architecture": [
-    "Microservices", "API Gateway", "Service Discovery",
-    "Containerization", "Cloud-Native Applications"
-  ],
-  "Methodologies": ["Agile", "Scrum", "DevOps Culture", "GitOps"],
-  "Languages": ["Arabic (Native)", "French (Fluent)", "English (Professional)"]
-}
-```
-
----
-
-## 🎓 Education
-
-### 🎯 Private Higher School of Engineering and Technology (ESPRIT) - Tunis
-**Software Engineering Degree** | 2023 - Present
-- 📚 Specialization: DevOps, Cloud Computing, Full-Stack Development
-- 🔧 Focus: Microservices Architecture, CI/CD, Containerization
-- 🤝 Practical Experience: Agile Methodologies (Scrum), Team Collaboration
-- 🎯 Currently seeking: **6-month end-of-study internship**
-
-### 🎨 Higher Institute of Multimedia Arts of Manouba (ISAMM) - Tunis
-**Bachelor's Degree in Information Technology** | 2020 - 2023
-- 💻 Foundation in software development and multimedia
-- 🎮 Vice President - **Life Of Gamers (LOG)** club
-- 🏆 Organized tournaments and managed club activities
-
-### 🏫 Bab El Khadhra High School - Tunis
-**High School Diploma (Baccalauréat)** | 2020
-
----
-
-## 🏆 Activities & Achievements
-
-### 🎯 Hackathons & Competitions
-- 🚀 **Hack4future** - GOMYCODE Hackathon | Developed educational platform with Angular
-- 🌙 **La Nuit de l'Info** - Event Participant | National technology competition
-- 🎓 **Tekup Technology Event** - Organizer | Helped organize major tech event in Tunis
-
-### 🎮 Leadership & Community
-- 👑 **Vice President** - Life Of Gamers (LOG) at ISAMM
-  - Organized gaming tournaments
-  - Managed member engagement activities
-  - Led team coordination and event planning
 
 ---
 
